@@ -1,0 +1,3 @@
+A Char Dham yatra is difficult. Explorers truly need to acquire the advantages gave, as just two of the sanctuaries (Badrinath and Gangotri) are open by vehicle. The excess two (Yamunotri and Kedarnath) require journey. Kedarnath has the lengthiest trip. It takes around 10-12 days to visit every one of the sanctuaries. Be that as it may, it's currently conceivable to cover every one of the sanctuaries in two days by helicopter.
+
+Read More:- <a href="https://www.chardhamtravel.com/">chardham yatra</a> || <a href="https://www.chardhamtravel.com/">char dham yatra</a>
